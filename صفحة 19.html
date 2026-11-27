@@ -1,0 +1,1768 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 3: Sports and Activities - Challenge Time! (صفحة 19)</title>
+    <!-- تحميل مكتبة Tailwind CSS للتصميم العصري المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط عربية وإنجليزية واضحة ومناسبة للأطفال -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f0fdf4;
+            background-image:
+                radial-gradient(at 8% 10%, rgba(74, 222, 128, 0.34) 0px, transparent 48%),
+                radial-gradient(at 92% 12%, rgba(56, 189, 248, 0.32) 0px, transparent 50%),
+                radial-gradient(at 88% 85%, rgba(251, 191, 36, 0.28) 0px, transparent 48%),
+                radial-gradient(at 12% 88%, rgba(167, 139, 250, 0.24) 0px, transparent 48%),
+                url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Ccircle cx='36' cy='36' r='2' fill='%2316a34a' fill-opacity='0.08'/%3E%3Ccircle cx='10' cy='10' r='1.5' fill='%230284c7' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .en-text {
+            font-family: 'Fredoka', 'Inter', sans-serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* حركات لطيفة وحيوية للأطفال */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.85); opacity: 0.9; }
+            50% { transform: scale(1.24); opacity: 0.2; }
+            100% { transform: scale(0.85); opacity: 0.9; }
+        }
+        .speaking-ring {
+            animation: pulse-ring 1.4s infinite ease-in-out;
+        }
+
+        @keyframes float-gentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-float {
+            animation: float-gentle 3.8s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: float-gentle 4.4s ease-in-out 1.1s infinite;
+        }
+
+        @keyframes bubble-rise {
+            0% { transform: translateY(18px) scale(0.85); opacity: 0; }
+            30% { opacity: 0.5; }
+            100% { transform: translateY(-48px) scale(1.1); opacity: 0; }
+        }
+        .bubble-dot {
+            animation: bubble-rise 4.5s infinite ease-in;
+        }
+
+        @keyframes pop-celebrate {
+            0% { transform: scale(0.92); }
+            45% { transform: scale(1.04); }
+            100% { transform: scale(1); }
+        }
+        .pop-success {
+            animation: pop-celebrate 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* أزرار لمسية ثلاثية الأبعاد مناسبة للأطفال والشاشات الذكية */
+        .tactile-btn {
+            transition: transform 0.16s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.16s ease, filter 0.16s ease;
+            cursor: pointer;
+        }
+        .tactile-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.03);
+        }
+        .tactile-btn:active {
+            transform: translateY(2px) scale(0.97);
+        }
+
+        .clickable-phrase {
+            cursor: pointer;
+            transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .clickable-phrase:hover {
+            transform: translateY(-2px);
+        }
+
+        .shake {
+            animation: shake 0.45s ease-in-out;
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-7px); }
+            40% { transform: translateX(7px); }
+            60% { transform: translateX(-5px); }
+            80% { transform: translateX(5px); }
+        }
+
+        /* تظليل البطاقة أو السطر النشط أثناء قراءة المعلمة */
+        .active-reading-box {
+            background-color: #fefce8 !important;
+            border-color: #f59e0b !important;
+            box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.35), 0 18px 28px -6px rgba(245, 158, 11, 0.28) !important;
+            transform: scale(1.015) translateY(-2px) !important;
+            transition: all 0.25s ease;
+            position: relative;
+            z-index: 20;
+        }
+        .active-reading-text {
+            background: linear-gradient(120deg, #fde047 0%, #fef08a 100%);
+            padding: 2px 10px;
+            border-radius: 10px;
+            color: #78350f !important;
+            box-decoration-break: clone;
+            -webkit-box-decoration-break: clone;
+            transition: all 0.25s ease;
+        }
+
+        /* بطاقة زجاجية فاخرة */
+        .storybook-card {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(22, 163, 74, 0.08);
+        }
+
+        /* قصاصات الاحتفال */
+        .confetti-piece {
+            position: fixed;
+            top: -12px;
+            width: 10px;
+            height: 16px;
+            border-radius: 3px;
+            z-index: 120;
+            pointer-events: none;
+            animation: confetti-fall 2.6s linear forwards;
+        }
+        @keyframes confetti-fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            85% { opacity: 1; }
+            100% { transform: translateY(105vh) rotate(560deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 pb-24">
+
+    <!-- ========================================== -->
+    <!-- الشريط العلوي الثابت: العنوان + نجوم الإنجاز + المعلمة الصوتية -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-50 bg-white/88 backdrop-blur-xl shadow-md border-b border-emerald-100/90">
+        <div class="max-w-7xl mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
+            <!-- عنوان الدرس وعداد النجوم -->
+            <div class="flex flex-wrap items-center gap-2.5">
+                <button type="button" onclick="speakText('Unit 3. Sports and Activities. Challenge Time!')" class="tactile-btn bg-gradient-to-r from-emerald-600 via-teal-600 to-sky-600 text-white px-4 sm:px-5 py-1.5 rounded-full font-bold text-sm sm:text-lg shadow-[0_3px_0_#047857] flex items-center gap-2" title="اضغط لسماع العنوان">
+                    <span class="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center text-xs">
+                        <i class="fa-solid fa-trophy text-amber-300"></i>
+                    </span>
+                    <span class="en-text tracking-wide">Unit 3: Challenge Time!</span>
+                    <i class="fa-solid fa-ear-listen text-emerald-100 text-sm"></i>
+                </button>
+
+                <!-- عداد نجوم الإنجاز الحي (صديقان × 5 حقول + هدفان = 12 نجمة) -->
+                <div id="star-progress-pill" class="flex items-center gap-2 bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-300/90 px-3 py-1 rounded-full shadow-sm">
+                    <i class="fa-solid fa-star text-amber-400 text-base drop-shadow-sm"></i>
+                    <span class="text-xs font-extrabold text-amber-900">النجوم:</span>
+                    <span id="stars-score-text" class="en-text text-sm font-black text-amber-700">0 / 12</span>
+                    <div class="hidden sm:block w-16 h-2 bg-amber-200/80 rounded-full overflow-hidden">
+                        <div id="stars-progress-bar" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-500" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- مؤشر المعلمة الصوتية (نفس نظام الصوت التعليمي الهادئ 100%) -->
+            <div id="teacher-status-box" class="flex flex-wrap items-center gap-2 bg-gradient-to-r from-teal-50 to-cyan-50 border border-teal-200/90 px-3 py-1.5 rounded-full shadow-inner">
+                <div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-teal-500 to-cyan-600 text-white shrink-0 shadow-sm">
+                    <span id="teacher-pulse" class="hidden absolute inset-0 rounded-full bg-teal-400 speaking-ring"></span>
+                    <i class="fa-solid fa-chalkboard-user relative z-10 text-sm"></i>
+                </div>
+                <div class="text-xs sm:text-sm">
+                    <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-teal-800 font-bold">
+                        <span class="hidden sm:inline">الصوت:</span>
+                        <select id="teacher-voice-select" onchange="changeTeacherVoice(this.value)" class="bg-white border border-teal-300 rounded-xl px-2 py-0.5 text-[11px] font-bold text-teal-950 focus:outline-none focus:ring-2 focus:ring-teal-400 cursor-pointer">
+                            <option value="calm-female" selected>معلمة هادئة (صوت تعليمي 0.76x)</option>
+                            <option value="calm-male">معلم هادئ (صوت تعليمي 0.76x)</option>
+                        </select>
+                        <button type="button" onclick="toggleSpeechSpeed()" id="speed-toggle-btn" class="bg-white hover:bg-teal-100 border border-teal-300 rounded-xl px-2.5 py-0.5 text-[11px] font-bold text-teal-950 transition cursor-pointer flex items-center gap-1" title="تبديل سرعة النطق للتدريب">
+                            <i class="fa-solid fa-gauge-high text-teal-600"></i>
+                            <span id="speed-label">هادئ (0.76x)</span>
+                        </button>
+                    </div>
+                </div>
+                <button type="button" onclick="stopAudio()" id="stop-audio-btn" class="hidden mr-1 bg-rose-500 hover:bg-rose-600 text-white px-3 py-1 rounded-full text-xs font-bold transition shadow-sm cursor-pointer">
+                    <i class="fa-solid fa-stop"></i> إيقاف
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- مؤشر القراءة الحي -->
+    <div id="liveReadingToast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 bg-slate-900/95 backdrop-blur-md text-white px-5 py-2.5 rounded-2xl shadow-2xl border border-emerald-500/40 flex items-center gap-3 transition-all duration-300 opacity-0 pointer-events-none translate-y-8 max-w-[94vw]">
+        <div class="w-3 h-3 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></div>
+        <div class="truncate" dir="ltr">
+            <span id="toastRateLabel" class="text-[11px] text-teal-300 block font-sans">Calm Educational Voice (0.76x):</span>
+            <span id="toastWord" class="en-text font-black text-amber-300 text-base sm:text-lg tracking-wide">...</span>
+        </div>
+    </div>
+
+    <!-- صندوق الإشعارات اللطيف للأطفال -->
+    <div id="toast-message" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 z-50 hidden bg-gradient-to-r from-slate-900 to-teal-950 text-white px-6 py-3 rounded-2xl shadow-2xl border border-amber-400/40 font-bold text-sm flex items-center gap-2.5 transition-all max-w-[92vw]">
+        <i class="fa-solid fa-sparkles text-amber-400 text-base"></i>
+        <span id="toast-text">أحسنت!</span>
+    </div>
+
+    <!-- المحتوى الرئيسي للدرس -->
+    <main class="max-w-7xl mx-auto px-3.5 sm:px-5 pt-6 space-y-9">
+
+        <!-- ========================================== -->
+        <!-- بطاقة الترحيب البصرية (Hero Banner) لصفحة 19 -->
+        <!-- ========================================== -->
+        <section class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-emerald-600 via-teal-600 to-sky-700 text-white shadow-xl border-2 border-white/60 p-5 sm:p-7">
+            <!-- فقاعات لطيفة في الخلفية -->
+            <span class="bubble-dot absolute bottom-2 left-12 w-4 h-4 rounded-full bg-white/25"></span>
+            <span class="bubble-dot absolute bottom-4 left-36 w-2.5 h-2.5 rounded-full bg-white/30" style="animation-delay: 1.2s;"></span>
+            <span class="bubble-dot absolute bottom-1 right-24 w-5 h-5 rounded-full bg-white/20" style="animation-delay: 2.1s;"></span>
+            <span class="bubble-dot absolute bottom-5 right-52 w-3 h-3 rounded-full bg-amber-200/35" style="animation-delay: 0.6s;"></span>
+
+            <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-5">
+                <div class="space-y-2.5 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md border border-white/30 px-3.5 py-1 rounded-full text-xs sm:text-sm font-extrabold">
+                        <i class="fa-solid fa-bolt text-amber-300"></i>
+                        <span>الوحدة الثالثة • الرياضات والأنشطة • الصفحة 19</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl font-black leading-tight drop-shadow-sm flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+                        <span class="en-text tracking-wide cursor-pointer" onclick="speakText('Challenge Time!')">Challenge Time!</span>
+                        <span class="en-text inline-block bg-lime-300 text-emerald-950 px-3.5 py-0.5 rounded-2xl text-xl sm:text-2xl shadow-md cursor-pointer" onclick="speakText('Sports and Activities Memory Quiz')">Memory Quiz</span>
+                    </h1>
+                </div>
+
+                <!-- بطاقتان سريعتان متوسّطتان لتشغيل الصديقين أو بدء اختبار الذاكرة -->
+                <div dir="ltr" class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                    <button type="button" onclick="playAllFriends()" class="tactile-btn bg-white/95 hover:bg-white text-emerald-700 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_rgba(15,23,42,0.18)] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-volume-high text-emerald-500"></i>
+                            <span>Listen to All</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-slate-500 leading-none">استمع لإجابات الصديقين</span>
+                    </button>
+                    <button type="button" onclick="startMemoryQuizMode()" class="tactile-btn bg-amber-300 hover:bg-amber-200 text-emerald-950 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_#b45309] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-brain text-rose-600"></i>
+                            <span>Memory Quiz!</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-amber-950 leading-none">ابدأ تحدي اختبار الذاكرة</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الأول (تمرين 3): Sports and Activities Memory Quiz (CD1 27) -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-emerald-200/90 overflow-hidden">
+            <!-- رأس التمرين الثالث -->
+            <div dir="ltr" class="bg-gradient-to-r from-emerald-600 via-green-600 to-teal-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('3. Sports and Activities Memory Quiz. Can you remember what sports or activities your friends like or want to try?')">
+                    <span class="bg-lime-300 text-emerald-950 w-10 h-10 rounded-2xl flex items-center justify-center font-black text-xl shadow-md shrink-0 en-text">3</span>
+                    <div>
+                        <h2 class="en-text text-lg sm:text-2xl font-extrabold tracking-wide leading-snug">Sports and Activities Memory Quiz</h2>
+                        <p class="en-text text-xs sm:text-sm text-emerald-50 font-semibold mt-0.5">Can you remember what sports or activities your friends like or want to try?</p>
+                        <span class="text-xs text-emerald-100 font-bold flex items-center gap-1.5 mt-1">
+                            <span class="bg-white/20 px-2 py-0.5 rounded-md en-text">CD1 27</span>
+                            <span dir="rtl">• هل تتذكر الرياضات والأنشطة التي يحبها أصدقاؤك أو يريدون تجربتها؟</span>
+                        </span>
+                    </div>
+                </div>
+                <div dir="rtl" class="flex flex-wrap items-center gap-2 ml-auto">
+                    <button type="button" onclick="resetAllFriends()" class="tactile-btn bg-white hover:bg-rose-50 text-rose-700 px-4 py-2 rounded-full text-xs sm:text-sm font-black flex items-center gap-1.5 shadow-[0_3px_0_#047857]">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <span>إعادة البطاقتين</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- شريط مصوّر تفاعلي لصور الصفحة الخمس في كتاب الطالب (كرة السلة، الرسم، التنس، الجري، الفخار) -->
+            <div class="bg-gradient-to-r from-emerald-50/90 via-teal-50/80 to-sky-50/90 border-b-2 border-emerald-100 p-4 sm:px-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-emerald-950">
+                        <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                            <i class="fa-solid fa-images"></i>
+                        </span>
+                        <span>صور الرياضات والأنشطة في الصفحة (اضغط على أي صورة للاستماع لنطقها):</span>
+                    </div>
+                </div>
+
+                <!-- 5 بطاقات مصوّرة متوسّطة ومطابقة لصور صفحة 19 -->
+                <div dir="ltr" class="flex flex-wrap justify-center gap-3">
+                    <!-- 1. basketball -->
+                    <button type="button" id="showcase-basketball" onclick="speakText('basketball', null, false, 'showcase-basketball')" class="sentence-box tactile-btn bg-white rounded-2xl border-2 border-orange-200 hover:border-amber-400 p-2.5 shadow-sm flex items-center gap-3 min-w-[175px] flex-1 max-w-[225px] group">
+                        <div class="w-14 h-14 rounded-xl bg-orange-50 border border-orange-100 flex items-center justify-center shrink-0 overflow-hidden">
+                            <!-- SVG: Basketball -->
+                            <svg viewBox="0 0 100 100" class="w-12 h-12 animate-float group-hover:scale-110 transition-transform">
+                                <defs>
+                                    <radialGradient id="p19Bball" cx="35%" cy="30%" r="70%">
+                                        <stop offset="0%" stop-color="#fb923c"/>
+                                        <stop offset="60%" stop-color="#ea580c"/>
+                                        <stop offset="100%" stop-color="#9a3412"/>
+                                    </radialGradient>
+                                </defs>
+                                <circle cx="50" cy="50" r="42" fill="url(#p19Bball)" stroke="#1e293b" stroke-width="3.2"/>
+                                <path d="M50,8 L50,92 M8,50 L92,50 M20,20 C36,36 36,64 20,80 M80,20 C64,36 64,64 80,80" fill="none" stroke="#1e293b" stroke-width="2.6"/>
+                                <ellipse cx="36" cy="30" rx="10" ry="5" transform="rotate(-25 36 30)" fill="#ffedd5" opacity="0.45"/>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <span class="sentence-text en-text block text-base font-black text-slate-900">basketball</span>
+                            <span dir="rtl" class="block text-xs font-bold text-orange-700">كرة السلة</span>
+                        </div>
+                    </button>
+
+                    <!-- 2. painting -->
+                    <button type="button" id="showcase-painting" onclick="speakText('painting', null, false, 'showcase-painting')" class="sentence-box tactile-btn bg-white rounded-2xl border-2 border-pink-200 hover:border-amber-400 p-2.5 shadow-sm flex items-center gap-3 min-w-[175px] flex-1 max-w-[225px] group">
+                        <div class="w-14 h-14 rounded-xl bg-pink-50 border border-pink-100 flex items-center justify-center shrink-0 overflow-hidden">
+                            <!-- SVG: Painting Easel & Palette -->
+                            <svg viewBox="0 0 110 100" class="w-13 h-13 animate-float-delayed group-hover:scale-110 transition-transform">
+                                <!-- حامل اللوحة الخشبي -->
+                                <line x1="68" y1="12" x2="54" y2="92" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="68" y1="12" x2="90" y2="92" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+                                <!-- لوحة الرسم -->
+                                <rect x="46" y="18" width="46" height="54" rx="4" fill="#fffbeb" stroke="#78350f" stroke-width="2.6"/>
+                                <path d="M52,62 Q62,40 72,50 Q80,32 88,62 Z" fill="#86efac"/>
+                                <circle cx="62" cy="34" r="6" fill="#fde047"/>
+                                <!-- لوحة الألوان (Palette) والفرشاة -->
+                                <path d="M12,64 C10,48 28,40 44,48 C54,54 54,70 42,76 C34,80 28,74 26,68 C22,64 14,74 12,64 Z" fill="#fde68a" stroke="#78350f" stroke-width="2.4"/>
+                                <circle cx="22" cy="56" r="3.6" fill="#ef4444"/>
+                                <circle cx="32" cy="50" r="3.6" fill="#3b82f6"/>
+                                <circle cx="42" cy="56" r="3.6" fill="#22c55e"/>
+                                <circle cx="40" cy="67" r="3.4" fill="#a855f7"/>
+                                <line x1="36" y1="78" x2="70" y2="44" stroke="#b45309" stroke-width="3.6" stroke-linecap="round"/>
+                                <polygon points="68,42 76,38 72,46" fill="#ec4899"/>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <span class="sentence-text en-text block text-base font-black text-slate-900">painting</span>
+                            <span dir="rtl" class="block text-xs font-bold text-pink-700">الرسم بالألوان</span>
+                        </div>
+                    </button>
+
+                    <!-- 3. tennis -->
+                    <button type="button" id="showcase-tennis" onclick="speakText('tennis', null, false, 'showcase-tennis')" class="sentence-box tactile-btn bg-white rounded-2xl border-2 border-lime-300 hover:border-amber-400 p-2.5 shadow-sm flex items-center gap-3 min-w-[175px] flex-1 max-w-[225px] group">
+                        <div class="w-14 h-14 rounded-xl bg-lime-50 border border-lime-200 flex items-center justify-center shrink-0 overflow-hidden">
+                            <!-- SVG: Tennis Racket & Ball -->
+                            <svg viewBox="0 0 100 100" class="w-12 h-12 animate-float group-hover:scale-110 transition-transform">
+                                <g transform="rotate(-34 50 50)">
+                                    <ellipse cx="44" cy="34" rx="22" ry="28" fill="#ffffff" stroke="#1e293b" stroke-width="4.5"/>
+                                    <g stroke="#94a3b8" stroke-width="1.4">
+                                        <line x1="32" y1="12" x2="32" y2="56"/><line x1="44" y1="6" x2="44" y2="62"/><line x1="56" y1="12" x2="56" y2="56"/>
+                                        <line x1="24" y1="22" x2="64" y2="22"/><line x1="22" y1="34" x2="66" y2="34"/><line x1="24" y1="46" x2="64" y2="46"/>
+                                    </g>
+                                    <path d="M36,60 L44,74 L52,60" fill="none" stroke="#1e293b" stroke-width="3.6" stroke-linejoin="round"/>
+                                    <rect x="40" y="72" width="8" height="22" rx="3" fill="#0f172a"/>
+                                </g>
+                                <circle cx="76" cy="54" r="11" fill="#bef264" stroke="#3f6212" stroke-width="2.2"/>
+                                <path d="M69,46 C73,52 73,56 69,62 M83,46 C79,52 79,56 83,62" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <span class="sentence-text en-text block text-base font-black text-slate-900">tennis</span>
+                            <span dir="rtl" class="block text-xs font-bold text-lime-700">التنس</span>
+                        </div>
+                    </button>
+
+                    <!-- 4. running -->
+                    <button type="button" id="showcase-running" onclick="speakText('running', null, false, 'showcase-running')" class="sentence-box tactile-btn bg-white rounded-2xl border-2 border-sky-200 hover:border-amber-400 p-2.5 shadow-sm flex items-center gap-3 min-w-[175px] flex-1 max-w-[225px] group">
+                        <div class="w-14 h-14 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center shrink-0 overflow-hidden">
+                            <!-- SVG: Runner on Track -->
+                            <svg viewBox="0 0 100 100" class="w-12 h-12 animate-float-delayed group-hover:scale-110 transition-transform">
+                                <rect x="4" y="66" width="92" height="30" rx="6" fill="#dc2626"/>
+                                <line x1="4" y1="78" x2="96" y2="78" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="8 6"/>
+                                <!-- العدّاء المنطلق -->
+                                <circle cx="62" cy="24" r="10" fill="#fbd5b5" stroke="#1e293b" stroke-width="2.2"/>
+                                <path d="M54,20 C56,12 68,12 72,20 Z" fill="#78350f"/>
+                                <path d="M56,36 L44,54 L64,58 L70,40 Z" fill="#334155" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M46,54 L28,68 M62,56 L78,70" stroke="#1e293b" stroke-width="6.5" stroke-linecap="round"/>
+                                <path d="M54,40 L34,46 M68,42 L84,36" stroke="#fbd5b5" stroke-width="5.5" stroke-linecap="round"/>
+                                <ellipse cx="26" cy="70" rx="7" ry="4" fill="#ef4444" stroke="#1e293b" stroke-width="1.8"/>
+                                <ellipse cx="80" cy="72" rx="7" ry="4" fill="#ef4444" stroke="#1e293b" stroke-width="1.8"/>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <span class="sentence-text en-text block text-base font-black text-slate-900">running</span>
+                            <span dir="rtl" class="block text-xs font-bold text-sky-700">الجري</span>
+                        </div>
+                    </button>
+
+                    <!-- 5. pottery -->
+                    <button type="button" id="showcase-pottery" onclick="speakText('pottery', null, false, 'showcase-pottery')" class="sentence-box tactile-btn bg-white rounded-2xl border-2 border-amber-300 hover:border-amber-500 p-2.5 shadow-sm flex items-center gap-3 min-w-[175px] flex-1 max-w-[225px] group">
+                        <div class="w-14 h-14 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0 overflow-hidden">
+                            <!-- SVG: Pottery Wheel -->
+                            <svg viewBox="0 0 100 100" class="w-12 h-12 animate-float group-hover:scale-110 transition-transform">
+                                <!-- عجلة الفخار الدائرية -->
+                                <ellipse cx="50" cy="74" rx="40" ry="15" fill="#94a3b8" stroke="#334155" stroke-width="2.6"/>
+                                <ellipse cx="50" cy="70" rx="34" ry="11" fill="#cbd5e1"/>
+                                <!-- إناء الفخار الطيني -->
+                                <path d="M36,36 C28,48 28,64 38,70 L62,70 C72,64 72,48 64,36 C60,30 40,30 36,36 Z" fill="#c2855c" stroke="#5c351e" stroke-width="2.6"/>
+                                <ellipse cx="50" cy="36" rx="14" ry="5" fill="#7c4728" stroke="#5c351e" stroke-width="2"/>
+                                <path d="M32,52 Q50,58 68,52" fill="none" stroke="#e5b895" stroke-width="2.6" stroke-linecap="round"/>
+                                <!-- يدان تشكلان الفخار -->
+                                <path d="M18,44 C26,44 32,48 34,56" fill="none" stroke="#f5c69d" stroke-width="7" stroke-linecap="round"/>
+                                <path d="M82,44 C74,44 68,48 66,56" fill="none" stroke="#f5c69d" stroke-width="7" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <span class="sentence-text en-text block text-base font-black text-slate-900">pottery</span>
+                            <span dir="rtl" class="block text-xs font-bold text-amber-800">صناعة الفخار</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- لوحة اختبار الذاكرة التفاعلي (تظهر عند الضغط على Memory Quiz!) -->
+            <!-- ========================================== -->
+            <div id="memory-quiz-panel" class="hidden p-5 sm:p-7 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 border-b-2 border-amber-300">
+                <div class="max-w-3xl mx-auto bg-white rounded-[1.8rem] border-2 border-amber-300 shadow-xl overflow-hidden pop-success">
+                    <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 px-5 py-3.5 flex flex-wrap items-center justify-between gap-2 text-white">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-brain text-2xl text-amber-200"></i>
+                            <div>
+                                <h3 class="font-black text-base sm:text-lg">تحدي اختبار الذاكرة! (<span class="en-text">Memory Quiz</span>)</h3>
+                                <p class="text-xs text-amber-100 font-bold">هل تتذكر إجابات أصدقائك دون النظر إلى البطاقات؟</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="bg-white/20 px-3 py-1 rounded-full text-xs font-black en-text" id="quiz-progress-badge">1 / 1</span>
+                            <button type="button" onclick="exitMemoryQuizMode()" class="tactile-btn bg-white text-rose-700 hover:bg-rose-50 px-3 py-1 rounded-full text-xs font-black">
+                                <i class="fa-solid fa-xmark"></i> إنهاء
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="p-5 sm:p-6 space-y-5 text-center">
+                        <div class="space-y-2">
+                            <button type="button" onclick="repeatMemoryQuizQuestion()" class="tactile-btn inline-flex items-center gap-2 bg-amber-100 hover:bg-amber-200 text-amber-950 px-4 py-1.5 rounded-full text-xs font-black border border-amber-300">
+                                <i class="fa-solid fa-volume-high text-amber-600"></i>
+                                <span>أعد سماع السؤال</span>
+                            </button>
+                            <p id="quiz-question-en" dir="ltr" class="en-text text-2xl sm:text-3xl font-black text-slate-900 leading-snug">...</p>
+                            <p id="quiz-question-ar" class="text-sm sm:text-base font-bold text-slate-500">...</p>
+                        </div>
+
+                        <div id="quiz-options-grid" dir="ltr" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+
+                        <div class="flex items-center justify-between border-t border-slate-100 pt-3 text-xs sm:text-sm font-extrabold text-slate-600">
+                            <span>الإجابات الصحيحة: <span id="quiz-score-num" class="en-text text-emerald-600 font-black">0</span></span>
+                            <span id="quiz-feedback-msg" class="text-amber-700">اختر الإجابة الصحيحة من ذاكرتك!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- بطاقتا الصديقين (1 و 2) مطابقتان 100% لكتاب الطالب -->
+            <!-- ========================================== -->
+            <div id="friends-cards-container" dir="ltr" class="p-4 sm:p-6 bg-gradient-to-b from-emerald-50/30 to-white grid grid-cols-1 xl:grid-cols-2 gap-6">
+
+                <!-- ============================== -->
+                <!-- بطاقة الصديق رقم 1 -->
+                <!-- ============================== -->
+                <div id="friend-card-1" class="bg-white rounded-[1.8rem] border-2 border-emerald-200 shadow-md overflow-hidden flex flex-col">
+                    <!-- ترويسة الصديق 1 -->
+                    <div class="bg-gradient-to-r from-emerald-500 to-teal-500 p-4 flex flex-wrap items-center justify-between gap-3 text-white">
+                        <div class="flex items-center gap-2.5 flex-1 min-w-[200px]">
+                            <span class="w-9 h-9 rounded-2xl bg-lime-300 text-emerald-950 font-black text-xl flex items-center justify-center shadow shrink-0 en-text">1</span>
+                            <div class="flex-1 min-w-0">
+                                <label for="friend-name-1" class="en-text text-xs font-extrabold text-emerald-100 block">Friend's name:</label>
+                                <div class="flex items-center gap-1.5 mt-0.5">
+                                    <input id="friend-name-1" type="text" maxlength="20" placeholder="Write name..." oninput="onFriendNameInput(1, this.value)" class="en-text w-full max-w-[170px] bg-white/95 text-slate-900 placeholder-slate-400 font-black text-base px-3 py-1 rounded-xl border-2 border-emerald-200 focus:outline-none focus:border-amber-400 shadow-inner">
+                                    <button type="button" onclick="openNamePicker(1)" class="tactile-btn bg-white/20 hover:bg-white/30 text-white px-2.5 py-1 rounded-xl text-xs font-bold shrink-0" title="اختر اسماً سريعاً">
+                                        <i class="fa-solid fa-user-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- تبديل الضمير He / She + زر استماع -->
+                        <div class="flex items-center gap-2">
+                            <div class="bg-emerald-800/35 p-1 rounded-xl flex items-center gap-1 border border-white/20">
+                                <button type="button" id="gender-1-he" onclick="setFriendGender(1, 'he')" class="tactile-btn en-text px-2.5 py-1 rounded-lg text-xs font-black bg-white text-emerald-800 shadow-sm">He</button>
+                                <button type="button" id="gender-1-she" onclick="setFriendGender(1, 'she')" class="tactile-btn en-text px-2.5 py-1 rounded-lg text-xs font-black text-emerald-100 hover:bg-white/15">She</button>
+                            </div>
+                            <button type="button" onclick="playFriendCard(1)" class="tactile-btn w-10 h-10 rounded-full bg-amber-300 hover:bg-amber-200 text-emerald-950 flex items-center justify-center shadow-[0_3px_0_#b45309] shrink-0" title="استمع لبطاقة الصديق 1">
+                                <i class="fa-solid fa-volume-high text-base"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- أسئلة وإجابات الصديق 1 الأربعة -->
+                    <div class="p-4 sm:p-5 space-y-3.5 flex-1">
+                        <!-- Q1: What sports does he/she like? -->
+                        <div id="f1-row-likeSport" onclick="speakFriendRow(1, 'likeSport')" class="sentence-box clickable-phrase bg-emerald-50/45 hover:bg-emerald-50 border-2 border-emerald-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-emerald-700">sports</span> does <span class="f1-pronoun-lower text-teal-700">he/she</span> like?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f1-pronoun-cap">He/She</span> likes
+                                        <button type="button" id="btn-f1-likeSport" onclick="event.stopPropagation(); openItemPicker(1, 'likeSport', 'sport')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[7rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-emerald-200 text-emerald-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f1-likeSport" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-emerald-100 pt-2 text-center">ما الرياضات التي يحبها؟ هو يحب <span class="text-amber-700 font-extrabold">________</span>.</p>
+                        </div>
+
+                        <!-- Q2: What sports does he/she want to try? -->
+                        <div id="f1-row-trySport" onclick="speakFriendRow(1, 'trySport')" class="sentence-box clickable-phrase bg-emerald-50/45 hover:bg-emerald-50 border-2 border-emerald-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-emerald-700">sports</span> does <span class="f1-pronoun-lower text-teal-700">he/she</span> want to try?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f1-pronoun-cap">He/She</span> wants to try
+                                        <button type="button" id="btn-f1-trySport" onclick="event.stopPropagation(); openItemPicker(1, 'trySport', 'sport')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[7rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-emerald-200 text-emerald-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f1-trySport" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-emerald-100 pt-2 text-center">ما الرياضات التي يريد أن يجربها؟ هو يريد أن يجرب <span class="text-amber-700 font-extrabold">________</span>.</p>
+                        </div>
+
+                        <!-- Q3: What activities does he/she like? -->
+                        <div id="f1-row-likeActivity" onclick="speakFriendRow(1, 'likeActivity')" class="sentence-box clickable-phrase bg-teal-50/45 hover:bg-teal-50 border-2 border-teal-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-pink-600">activities</span> does <span class="f1-pronoun-lower text-teal-700">he/she</span> like?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f1-pronoun-cap">He/She</span>
+                                        <button type="button" id="btn-f1-likeActivity" onclick="event.stopPropagation(); openItemPicker(1, 'likeActivity', 'activity')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[8.5rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-pink-400 bg-pink-50 hover:bg-pink-100 text-pink-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>____________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-teal-200 text-teal-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f1-likeActivity" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-teal-100 pt-2 text-center">ما الأنشطة التي يحبها؟ هو يحب <span class="text-pink-700 font-extrabold">________</span>.</p>
+                        </div>
+
+                        <!-- Q4: What activities does he/she want to try? -->
+                        <div id="f1-row-tryActivity" onclick="speakFriendRow(1, 'tryActivity')" class="sentence-box clickable-phrase bg-teal-50/45 hover:bg-teal-50 border-2 border-teal-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-pink-600">activities</span> does <span class="f1-pronoun-lower text-teal-700">he/she</span> want to try?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f1-pronoun-cap">He/She</span>
+                                        <button type="button" id="btn-f1-tryActivity" onclick="event.stopPropagation(); openItemPicker(1, 'tryActivity', 'activity')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[8.5rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-pink-400 bg-pink-50 hover:bg-pink-100 text-pink-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>____________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-teal-200 text-teal-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f1-tryActivity" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-teal-100 pt-2 text-center">ما الأنشطة التي يريد أن يجربها؟ هو يريد أن يجرب <span class="text-pink-700 font-extrabold">________</span>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============================== -->
+                <!-- بطاقة الصديق رقم 2 -->
+                <!-- ============================== -->
+                <div id="friend-card-2" class="bg-white rounded-[1.8rem] border-2 border-sky-200 shadow-md overflow-hidden flex flex-col">
+                    <!-- ترويسة الصديق 2 -->
+                    <div class="bg-gradient-to-r from-sky-600 to-indigo-600 p-4 flex flex-wrap items-center justify-between gap-3 text-white">
+                        <div class="flex items-center gap-2.5 flex-1 min-w-[200px]">
+                            <span class="w-9 h-9 rounded-2xl bg-amber-300 text-indigo-950 font-black text-xl flex items-center justify-center shadow shrink-0 en-text">2</span>
+                            <div class="flex-1 min-w-0">
+                                <label for="friend-name-2" class="en-text text-xs font-extrabold text-sky-100 block">Friend's name:</label>
+                                <div class="flex items-center gap-1.5 mt-0.5">
+                                    <input id="friend-name-2" type="text" maxlength="20" placeholder="Write name..." oninput="onFriendNameInput(2, this.value)" class="en-text w-full max-w-[170px] bg-white/95 text-slate-900 placeholder-slate-400 font-black text-base px-3 py-1 rounded-xl border-2 border-sky-200 focus:outline-none focus:border-amber-400 shadow-inner">
+                                    <button type="button" onclick="openNamePicker(2)" class="tactile-btn bg-white/20 hover:bg-white/30 text-white px-2.5 py-1 rounded-xl text-xs font-bold shrink-0" title="اختر اسماً سريعاً">
+                                        <i class="fa-solid fa-user-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- تبديل الضمير He / She + زر استماع -->
+                        <div class="flex items-center gap-2">
+                            <div class="bg-indigo-900/35 p-1 rounded-xl flex items-center gap-1 border border-white/20">
+                                <button type="button" id="gender-2-he" onclick="setFriendGender(2, 'he')" class="tactile-btn en-text px-2.5 py-1 rounded-lg text-xs font-black bg-white text-indigo-800 shadow-sm">He</button>
+                                <button type="button" id="gender-2-she" onclick="setFriendGender(2, 'she')" class="tactile-btn en-text px-2.5 py-1 rounded-lg text-xs font-black text-sky-100 hover:bg-white/15">She</button>
+                            </div>
+                            <button type="button" onclick="playFriendCard(2)" class="tactile-btn w-10 h-10 rounded-full bg-amber-300 hover:bg-amber-200 text-indigo-950 flex items-center justify-center shadow-[0_3px_0_#b45309] shrink-0" title="استمع لبطاقة الصديق 2">
+                                <i class="fa-solid fa-volume-high text-base"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- أسئلة وإجابات الصديق 2 الأربعة -->
+                    <div class="p-4 sm:p-5 space-y-3.5 flex-1">
+                        <!-- Q1: What sports does he/she like? -->
+                        <div id="f2-row-likeSport" onclick="speakFriendRow(2, 'likeSport')" class="sentence-box clickable-phrase bg-sky-50/45 hover:bg-sky-50 border-2 border-sky-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-sky-700">sports</span> does <span class="f2-pronoun-lower text-indigo-700">he/she</span> like?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f2-pronoun-cap">He/She</span> likes
+                                        <button type="button" id="btn-f2-likeSport" onclick="event.stopPropagation(); openItemPicker(2, 'likeSport', 'sport')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[7rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-sky-200 text-sky-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f2-likeSport" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-sky-100 pt-2 text-center">ما الرياضات التي يحبها؟ هو يحب <span class="text-amber-700 font-extrabold">________</span>.</p>
+                        </div>
+
+                        <!-- Q2: What sports does he/she want to try? -->
+                        <div id="f2-row-trySport" onclick="speakFriendRow(2, 'trySport')" class="sentence-box clickable-phrase bg-sky-50/45 hover:bg-sky-50 border-2 border-sky-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-sky-700">sports</span> does <span class="f2-pronoun-lower text-indigo-700">he/she</span> want to try?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f2-pronoun-cap">He/She</span> wants to try
+                                        <button type="button" id="btn-f2-trySport" onclick="event.stopPropagation(); openItemPicker(2, 'trySport', 'sport')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[7rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-sky-200 text-sky-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f2-trySport" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-sky-100 pt-2 text-center">ما الرياضات التي يريد أن يجربها؟ هو يريد أن يجرب <span class="text-amber-700 font-extrabold">________</span>.</p>
+                        </div>
+
+                        <!-- Q3: What activities does he/she like? -->
+                        <div id="f2-row-likeActivity" onclick="speakFriendRow(2, 'likeActivity')" class="sentence-box clickable-phrase bg-indigo-50/45 hover:bg-indigo-50 border-2 border-indigo-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-pink-600">activities</span> does <span class="f2-pronoun-lower text-indigo-700">he/she</span> like?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f2-pronoun-cap">He/She</span>
+                                        <button type="button" id="btn-f2-likeActivity" onclick="event.stopPropagation(); openItemPicker(2, 'likeActivity', 'activity')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[8.5rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-pink-400 bg-pink-50 hover:bg-pink-100 text-pink-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>____________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-indigo-200 text-indigo-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f2-likeActivity" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-indigo-100 pt-2 text-center">ما الأنشطة التي يحبها؟ هو يحب <span class="text-pink-700 font-extrabold">________</span>.</p>
+                        </div>
+
+                        <!-- Q4: What activities does he/she want to try? -->
+                        <div id="f2-row-tryActivity" onclick="speakFriendRow(2, 'tryActivity')" class="sentence-box clickable-phrase bg-indigo-50/45 hover:bg-indigo-50 border-2 border-indigo-100 hover:border-amber-400 rounded-2xl p-3.5 space-y-2">
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="space-y-1.5 flex-1 min-w-0">
+                                    <p class="sentence-text en-text text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+                                        What <span class="text-pink-600">activities</span> does <span class="f2-pronoun-lower text-indigo-700">he/she</span> want to try?
+                                    </p>
+                                    <p class="fit-answer-line en-text text-base sm:text-lg font-extrabold text-slate-800 whitespace-nowrap">
+                                        <span class="f2-pronoun-cap">He/She</span>
+                                        <button type="button" id="btn-f2-tryActivity" onclick="event.stopPropagation(); openItemPicker(2, 'tryActivity', 'activity')" class="tactile-btn inline-flex items-center gap-1.5 min-w-[8.5rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-pink-400 bg-pink-50 hover:bg-pink-100 text-pink-800 font-black text-[0.88em] whitespace-nowrap align-middle">
+                                            <span>____________</span>
+                                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                                        </button>.
+                                    </p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white border border-indigo-200 text-indigo-600 flex items-center justify-center shrink-0 text-xs">
+                                    <i class="fa-solid fa-volume-high"></i>
+                                </span>
+                            </div>
+                            <p id="ar-f2-tryActivity" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-600 border-t border-indigo-100 pt-2 text-center">ما الأنشطة التي يريد أن يجربها؟ هو يريد أن يجرب <span class="text-pink-700 font-extrabold">________</span>.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثاني: I Can ... (أهداف الوحدة GOAL 17 & GOAL 18 — متوسّطة ودون قراءة صوتية) -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-emerald-300/90 overflow-hidden">
+            <div dir="ltr" class="bg-gradient-to-r from-emerald-600 via-teal-600 to-green-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3">
+                    <span class="w-11 h-11 rounded-2xl bg-amber-300 text-emerald-950 flex items-center justify-center font-black text-2xl shadow-md shrink-0">
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                    <div>
+                        <h3 class="en-text text-2xl sm:text-3xl font-black tracking-wide">I Can ...</h3>
+                        <span dir="rtl" class="text-xs text-emerald-100 font-bold block">تقييم ذاتي للطالب • ضع علامة (✓) بعد إتقان كل هدف</span>
+                    </div>
+                </div>
+            </div>
+
+            <div dir="ltr" class="p-5 sm:p-6 bg-gradient-to-b from-emerald-50/50 to-white space-y-4">
+                <!-- GOAL 17 -->
+                <div id="goal-card-17" class="bg-white border-2 border-emerald-200 rounded-2xl p-4 sm:px-5 flex items-center justify-between gap-4 shadow-sm">
+                    <div class="space-y-1 flex-1 text-center">
+                        <p class="en-text text-lg sm:text-xl font-extrabold text-slate-900 text-center">
+                            • ask and answer two questions about <span class="text-emerald-700">sports</span> and <span class="text-pink-600">activities</span>.
+                        </p>
+                        <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 text-center">أستطيع أن أسأل وأجيب عن سؤالين حول الرياضات والأنشطة.</p>
+                    </div>
+                    <button type="button" id="goal-btn-17" onclick="toggleGoal(17)" class="tactile-btn flex flex-col items-center justify-center w-20 h-16 rounded-2xl border-2 border-indigo-400 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 shrink-0 shadow-sm overflow-hidden" title="حدد عند إتقان الهدف 17">
+                        <span id="goal-check-17" class="flex-1 flex items-center justify-center text-2xl text-slate-300 font-black">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="w-full bg-indigo-700 text-white text-[10px] font-black py-0.5 text-center en-text">GOAL 17</span>
+                    </button>
+                </div>
+
+                <!-- GOAL 18 -->
+                <div id="goal-card-18" class="bg-white border-2 border-emerald-200 rounded-2xl p-4 sm:px-5 flex items-center justify-between gap-4 shadow-sm">
+                    <div class="space-y-1 flex-1 text-center">
+                        <p class="en-text text-lg sm:text-xl font-extrabold text-slate-900 text-center">
+                            • remember what <span class="text-emerald-700">sports</span> and <span class="text-pink-600">activities</span> two of my friends like or want to try.
+                        </p>
+                        <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 text-center">أستطيع تذكّر الرياضات والأنشطة التي يحبها أو يريد تجربتها اثنان من أصدقائي.</p>
+                    </div>
+                    <button type="button" id="goal-btn-18" onclick="toggleGoal(18)" class="tactile-btn flex flex-col items-center justify-center w-20 h-16 rounded-2xl border-2 border-indigo-400 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 shrink-0 shadow-sm overflow-hidden" title="حدد عند إتقان الهدف 18">
+                        <span id="goal-check-18" class="flex-1 flex items-center justify-center text-2xl text-slate-300 font-black">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="w-full bg-indigo-700 text-white text-[10px] font-black py-0.5 text-center en-text">GOAL 18</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- شارة رقم الصفحة والوحدة: UNIT 3 • PAGE 19 -->
+        <!-- ========================================== -->
+        <div class="flex justify-center pt-1">
+            <div dir="ltr" onclick="speakText('Unit 3, Page 19. Challenge Time!')" title="اضغط للاستماع لرقم الصفحة" class="clickable-phrase bg-[#fffbeb] border-2 border-amber-200 rounded-3xl p-3.5 sm:px-7 shadow-md inline-flex items-center gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-emerald-600 via-teal-600 to-sky-600 text-white font-black text-2xl flex items-center justify-center shadow-md shrink-0 en-text">
+                    19
+                </div>
+                <div class="text-left">
+                    <div class="en-text text-lg sm:text-xl font-black text-emerald-900 tracking-wide flex items-center gap-1.5">
+                        <span>UNIT 3</span>
+                        <span class="text-emerald-600">•</span>
+                        <span>PAGE <span class="text-emerald-600">19</span></span>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-amber-800 mt-0.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-book-open text-emerald-600"></i>
+                        <span>صفحة ١٩ • كتاب الطالب</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- تذييل تعليمي -->
+    <footer class="max-w-7xl mx-auto px-4 pt-8 pb-4 text-center">
+        <div class="bg-white/90 border border-emerald-200/80 rounded-2xl py-3 px-6 inline-flex flex-wrap items-center justify-center gap-3 shadow-sm text-xs sm:text-sm text-slate-600">
+            <span class="en-text font-extrabold text-emerald-700 tracking-wide">LANGUA LEARN</span>
+            <span class="text-slate-300">•</span>
+            <span class="font-bold text-slate-700">جميع الحقوق محفوظة للأستاذ: ماجد سعد السويهري</span>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- نافذة اختيار الرياضة أو النشاط أو اسم الصديق -->
+    <!-- ========================================== -->
+    <div id="picker-modal" onclick="closePickerModal()" class="fixed inset-0 z-[100] hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div onclick="event.stopPropagation()" class="bg-white rounded-[2rem] border-2 border-emerald-200 shadow-2xl max-w-xl w-full overflow-hidden pop-success">
+            <div id="picker-modal-header" class="bg-gradient-to-r from-emerald-600 to-teal-600 px-5 py-4 flex items-center justify-between text-white">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-hand-pointer text-amber-300 text-lg"></i>
+                    <h4 id="picker-modal-title" class="font-black text-base sm:text-lg">اختر الإجابة</h4>
+                </div>
+                <button type="button" onclick="closePickerModal()" class="w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition cursor-pointer" title="إغلاق">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="picker-modal-body" class="p-5 space-y-4 max-h-[75vh] overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- البرمجة التفاعلية ونظام الصوت التعليمي الهادئ -->
+    <!-- ========================================== -->
+    <script>
+        // ==========================================
+        // قوائم الرياضات والأنشطة وأسماء الأصدقاء المقترحة
+        // ==========================================
+        const sportsCatalog = [
+            { name: 'tennis', ar: 'التنس', group: 'common' },
+            { name: 'football', ar: 'كرة القدم', group: 'common' },
+            { name: 'basketball', ar: 'كرة السلة', group: 'common' },
+            { name: 'horse riding', ar: 'ركوب الخيل', group: 'common' },
+            { name: 'volleyball', ar: 'الكرة الطائرة', group: 'common' },
+            { name: 'running', ar: 'الجري', group: 'common' },
+            { name: 'scuba diving', ar: 'الغوص', group: 'dangerous' },
+            { name: 'sky diving', ar: 'القفز المظلي', group: 'dangerous' },
+            { name: 'hang gliding', ar: 'الطيران الشراعي', group: 'dangerous' },
+            { name: 'bungee jumping', ar: 'القفز بالحبل', group: 'dangerous' },
+            { name: 'rock climbing', ar: 'تسلق الصخور', group: 'dangerous' }
+        ];
+
+        const activitiesCatalog = [
+            { name: 'painting', ar: 'الرسم بالألوان' },
+            { name: 'pottery', ar: 'صناعة الفخار' },
+            { name: 'drawing', ar: 'الرسم' },
+            { name: 'reading', ar: 'القراءة' },
+            { name: 'cooking', ar: 'الطبخ' },
+            { name: 'computer games', ar: 'ألعاب الحاسوب' },
+            { name: 'photography', ar: 'التصوير' },
+            { name: 'board games', ar: 'الألعاب اللوحية' },
+            { name: 'gardening', ar: 'الزراعة' }
+        ];
+
+        const suggestedFriendNames = [
+            { name: 'Ali', ar: 'علي', gender: 'he' },
+            { name: 'Omar', ar: 'عمر', gender: 'he' },
+            { name: 'Khalid', ar: 'خالد', gender: 'he' },
+            { name: 'Faisal', ar: 'فيصل', gender: 'he' },
+            { name: 'Sara', ar: 'سارة', gender: 'she' },
+            { name: 'Nora', ar: 'نورة', gender: 'she' },
+            { name: 'Reem', ar: 'ريم', gender: 'she' },
+            { name: 'Lama', ar: 'لمى', gender: 'she' }
+        ];
+
+        const itemArMap = {};
+        sportsCatalog.forEach(s => { itemArMap[s.name] = s.ar; });
+        activitiesCatalog.forEach(a => { itemArMap[a.name] = a.ar; });
+
+        // حالة الصديقين (فارغة تماماً عند البدء دون إجابة تلقائية)
+        const friendsState = {
+            1: { name: '', gender: 'he', likeSport: null, trySport: null, likeActivity: null, tryActivity: null },
+            2: { name: '', gender: 'he', likeSport: null, trySport: null, likeActivity: null, tryActivity: null }
+        };
+
+        // ==========================================
+        // نظام النجوم والمؤثرات التشجيعية اللطيفة
+        // ==========================================
+        const completedTasks = new Set();
+        const TOTAL_TASKS = 12; // 5 حقول للصديق 1 + 5 حقول للصديق 2 + هدفان (GOAL 17 & 18)
+
+        function markTaskCompleted(taskKey) {
+            const wasNew = !completedTasks.has(taskKey);
+            completedTasks.add(taskKey);
+            updateStarsUI();
+            if (wasNew && completedTasks.size === TOTAL_TASKS) {
+                launchConfetti(48);
+                playCelebrationChime(true);
+                showToast('رائع يا بطل! أتممت صفحة تحدي الذاكرة بالكامل وحصلت على 12/12 نجمة! 🌟');
+            } else if (wasNew) {
+                playCelebrationChime(false);
+            }
+        }
+
+        function removeTaskCompleted(taskKey) {
+            completedTasks.delete(taskKey);
+            updateStarsUI();
+        }
+
+        function updateStarsUI() {
+            const scoreEl = document.getElementById('stars-score-text');
+            const barEl = document.getElementById('stars-progress-bar');
+            const pillEl = document.getElementById('star-progress-pill');
+            const count = completedTasks.size;
+            if (scoreEl) scoreEl.textContent = `${count} / ${TOTAL_TASKS}`;
+            if (barEl) barEl.style.width = `${Math.round((count / TOTAL_TASKS) * 100)}%`;
+            if (pillEl) {
+                pillEl.classList.remove('pop-success');
+                void pillEl.offsetWidth;
+                pillEl.classList.add('pop-success');
+            }
+        }
+
+        let audioCtx = null;
+        function playCelebrationChime(isGrand = false) {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const notes = isGrand ? [523.25, 659.25, 783.99, 1046.5] : [587.33, 880];
+                const now = audioCtx.currentTime;
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+                    gain.gain.setValueAtTime(0.001, now + idx * 0.08);
+                    gain.gain.exponentialRampToValueAtTime(0.08, now + idx * 0.08 + 0.02);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now + idx * 0.08);
+                    osc.stop(now + idx * 0.08 + 0.3);
+                });
+            } catch (e) {}
+        }
+
+        function playGentleTryAgainTone() {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(280, now);
+                osc.frequency.exponentialRampToValueAtTime(210, now + 0.18);
+                gain.gain.setValueAtTime(0.06, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(now);
+                osc.stop(now + 0.22);
+            } catch (e) {}
+        }
+
+        function launchConfetti(count = 24) {
+            const colors = ['#10b981', '#f59e0b', '#f43f5e', '#0ea5e9', '#a855f7', '#facc15'];
+            for (let i = 0; i < count; i++) {
+                const piece = document.createElement('div');
+                piece.className = 'confetti-piece';
+                piece.style.left = `${Math.random() * 100}vw`;
+                piece.style.backgroundColor = colors[i % colors.length];
+                piece.style.animationDelay = `${Math.random() * 0.5}s`;
+                piece.style.animationDuration = `${1.9 + Math.random() * 1.2}s`;
+                document.body.appendChild(piece);
+                setTimeout(() => piece.remove(), 3400);
+            }
+        }
+
+        // ==========================================
+        // إدارة بطاقتي الصديقين (الأسماء، الضمائر، الاختيارات، والترجمة التلقائية)
+        // ==========================================
+        function onFriendNameInput(friendNum, rawVal) {
+            const clean = rawVal.trim();
+            friendsState[friendNum].name = clean;
+            if (clean.length > 0) {
+                markTaskCompleted(`f${friendNum}-name`);
+            } else {
+                removeTaskCompleted(`f${friendNum}-name`);
+            }
+        }
+
+        function setFriendGender(friendNum, gender) {
+            friendsState[friendNum].gender = gender;
+            const heBtn = document.getElementById(`gender-${friendNum}-he`);
+            const sheBtn = document.getElementById(`gender-${friendNum}-she`);
+            const activeClass = friendNum === 1
+                ? 'tactile-btn en-text px-2.5 py-1 rounded-lg text-xs font-black bg-white text-emerald-800 shadow-sm'
+                : 'tactile-btn en-text px-2.5 py-1 rounded-lg text-xs font-black bg-white text-indigo-800 shadow-sm';
+            const inactiveClass = 'tactile-btn en-text px-2.5 py-1 rounded-lg text-xs font-black text-white/85 hover:bg-white/15';
+
+            if (heBtn && sheBtn) {
+                heBtn.className = gender === 'he' ? activeClass : inactiveClass;
+                sheBtn.className = gender === 'she' ? activeClass : inactiveClass;
+            }
+
+            const cap = gender === 'he' ? 'He' : 'She';
+            const low = gender === 'he' ? 'he' : 'she';
+            document.querySelectorAll(`.f${friendNum}-pronoun-cap`).forEach(el => { el.textContent = cap; });
+            document.querySelectorAll(`.f${friendNum}-pronoun-lower`).forEach(el => { el.textContent = low; });
+
+            ['likeSport', 'trySport', 'likeActivity', 'tryActivity'].forEach(field => {
+                updateFriendRowArabic(friendNum, field);
+            });
+            fitAllAnswerLines();
+        }
+
+        function updateFriendRowArabic(friendNum, field) {
+            const arEl = document.getElementById(`ar-f${friendNum}-${field}`);
+            if (!arEl) return;
+            const st = friendsState[friendNum];
+            const isHe = st.gender === 'he';
+            const val = st[field];
+            const arItem = val ? `<span class="text-emerald-700 font-black">${itemArMap[val] || val}</span>` : `<span class="${field.includes('Activity') ? 'text-pink-700' : 'text-amber-700'} font-extrabold">________</span>`;
+
+            if (field === 'likeSport') {
+                arEl.innerHTML = isHe
+                    ? `ما الرياضات التي يحبها؟ هو يحب ${arItem}.`
+                    : `ما الرياضات التي تحبها؟ هي تحب ${arItem}.`;
+            } else if (field === 'trySport') {
+                arEl.innerHTML = isHe
+                    ? `ما الرياضات التي يريد أن يجربها؟ هو يريد أن يجرب ${arItem}.`
+                    : `ما الرياضات التي تريد أن تجربها؟ هي تريد أن تجرب ${arItem}.`;
+            } else if (field === 'likeActivity') {
+                arEl.innerHTML = isHe
+                    ? `ما الأنشطة التي يحبها؟ هو يحب ${arItem}.`
+                    : `ما الأنشطة التي تحبها؟ هي تحب ${arItem}.`;
+            } else if (field === 'tryActivity') {
+                arEl.innerHTML = isHe
+                    ? `ما الأنشطة التي يريد أن يجربها؟ هو يريد أن يجرب ${arItem}.`
+                    : `ما الأنشطة التي تريد أن تجربها؟ هي تريد أن تجرب ${arItem}.`;
+            }
+        }
+
+        // ملاءمة تلقائية لأسطر الإجابات لتبقى دائماً في سطر واحد متصل
+        function fitAllAnswerLines() {
+            const lines = document.querySelectorAll('.fit-answer-line');
+            const basePx = window.innerWidth >= 640 ? 18 : 16;
+            const minPx = 11.5;
+
+            lines.forEach(line => {
+                const parent = line.parentElement;
+                if (!parent) return;
+                line.style.fontSize = `${basePx}px`;
+                const availableWidth = parent.clientWidth - 2;
+                if (availableWidth <= 0) return;
+
+                let size = basePx;
+                while (line.scrollWidth > availableWidth && size > minPx) {
+                    size = Math.max(minPx, +(size - 0.5).toFixed(1));
+                    line.style.fontSize = `${size}px`;
+                }
+            });
+        }
+
+        // نافذة الاختيار (اسم صديق / رياضة / نشاط)
+        let activePickerTarget = null;
+
+        function openNamePicker(friendNum) {
+            activePickerTarget = { friendNum, mode: 'name' };
+            const modal = document.getElementById('picker-modal');
+            const titleEl = document.getElementById('picker-modal-title');
+            const bodyEl = document.getElementById('picker-modal-body');
+            if (!modal || !bodyEl) return;
+
+            if (titleEl) titleEl.textContent = `اختر اسم الصديق رقم ${friendNum} (أو اكتبه يدوياً)`;
+            bodyEl.innerHTML = `
+                <div dir="ltr" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                    ${suggestedFriendNames.map(item => `
+                        <button type="button" onclick="applyPickedName(${friendNum}, '${item.name}', '${item.gender}')" class="tactile-btn ${item.gender === 'he' ? 'bg-sky-50 hover:bg-sky-500 text-sky-900 border-sky-200' : 'bg-pink-50 hover:bg-pink-500 text-pink-900 border-pink-200'} hover:text-white border-2 rounded-2xl p-3 text-center transition">
+                            <span class="en-text block text-lg font-black">${item.name}</span>
+                            <span dir="rtl" class="block text-xs font-bold opacity-80 mt-0.5">${item.ar} (${item.gender === 'he' ? 'He' : 'She'})</span>
+                        </button>
+                    `).join('')}
+                </div>
+            `;
+            modal.classList.remove('hidden');
+        }
+
+        function applyPickedName(friendNum, name, gender) {
+            const input = document.getElementById(`friend-name-${friendNum}`);
+            if (input) input.value = name;
+            onFriendNameInput(friendNum, name);
+            setFriendGender(friendNum, gender);
+            closePickerModal();
+            speakText(`Friend's name: ${name}.`);
+            showToast(`تم اختيار الصديق (${name}) بنجاح!`);
+        }
+
+        function openItemPicker(friendNum, field, category) {
+            activePickerTarget = { friendNum, field, category };
+            const modal = document.getElementById('picker-modal');
+            const titleEl = document.getElementById('picker-modal-title');
+            const bodyEl = document.getElementById('picker-modal-body');
+            if (!modal || !bodyEl) return;
+
+            if (category === 'sport') {
+                if (titleEl) titleEl.textContent = field === 'likeSport' ? 'اختر الرياضة التي يحبها صديقك' : 'اختر الرياضة التي يريد صديقك تجربتها';
+                const common = sportsCatalog.filter(s => s.group === 'common');
+                const dangerous = sportsCatalog.filter(s => s.group === 'dangerous');
+                bodyEl.innerHTML = `
+                    <div>
+                        <p class="text-xs font-extrabold text-emerald-700 mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-trophy text-emerald-500"></i>
+                            <span>الرياضات الشائعة (<span class="en-text">Common Sports</span>):</span>
+                        </p>
+                        <div dir="ltr" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                            ${common.map(s => `
+                                <button type="button" onclick="applyPickedItem('${s.name}')" class="tactile-btn bg-emerald-50 hover:bg-emerald-500 text-emerald-900 hover:text-white border-2 border-emerald-200 rounded-2xl p-2.5 text-center transition">
+                                    <span class="en-text block text-base font-black">${s.name}</span>
+                                    <span dir="rtl" class="block text-xs font-bold opacity-80 mt-0.5">${s.ar}</span>
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xs font-extrabold text-rose-700 mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-fire-flame-curved text-rose-500"></i>
+                            <span>الرياضات الخطرة (<span class="en-text">Dangerous Sports</span>):</span>
+                        </p>
+                        <div dir="ltr" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                            ${dangerous.map(s => `
+                                <button type="button" onclick="applyPickedItem('${s.name}')" class="tactile-btn bg-rose-50 hover:bg-rose-500 text-rose-900 hover:text-white border-2 border-rose-200 rounded-2xl p-2.5 text-center transition">
+                                    <span class="en-text block text-base font-black">${s.name}</span>
+                                    <span dir="rtl" class="block text-xs font-bold opacity-80 mt-0.5">${s.ar}</span>
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            } else {
+                if (titleEl) titleEl.textContent = field === 'likeActivity' ? 'اختر النشاط الذي يحبه صديقك' : 'اختر النشاط الذي يريد صديقك تجربته';
+                bodyEl.innerHTML = `
+                    <div>
+                        <p class="text-xs font-extrabold text-pink-700 mb-2 flex items-center gap-1.5">
+                            <i class="fa-solid fa-palette text-pink-500"></i>
+                            <span>الأنشطة والهوايات (<span class="en-text">Activities</span>):</span>
+                        </p>
+                        <div dir="ltr" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                            ${activitiesCatalog.map(a => `
+                                <button type="button" onclick="applyPickedItem('${a.name}')" class="tactile-btn bg-pink-50 hover:bg-pink-500 text-pink-900 hover:text-white border-2 border-pink-200 rounded-2xl p-2.5 text-center transition">
+                                    <span class="en-text block text-base font-black">${a.name}</span>
+                                    <span dir="rtl" class="block text-xs font-bold opacity-80 mt-0.5">${a.ar}</span>
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            modal.classList.remove('hidden');
+        }
+
+        function closePickerModal() {
+            const modal = document.getElementById('picker-modal');
+            if (modal) modal.classList.add('hidden');
+            activePickerTarget = null;
+        }
+
+        function applyPickedItem(itemName) {
+            if (!activePickerTarget) return;
+            const { friendNum, field } = activePickerTarget;
+            friendsState[friendNum][field] = itemName;
+            closePickerModal();
+
+            const btn = document.getElementById(`btn-f${friendNum}-${field}`);
+            const row = document.getElementById(`f${friendNum}-row-${field}`);
+
+            let displayLabel = itemName;
+            if (field === 'likeActivity') displayLabel = `likes ${itemName}`;
+            if (field === 'tryActivity') displayLabel = `wants to try ${itemName}`;
+
+            if (btn) {
+                btn.innerHTML = `<span>${displayLabel}</span> <i class="fa-solid fa-check text-xs"></i>`;
+                btn.className = 'tactile-btn inline-flex items-center gap-1.5 min-w-[6.5rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-emerald-500 bg-emerald-100 hover:bg-emerald-200 text-emerald-800 font-black text-[0.88em] whitespace-nowrap align-middle shadow-sm';
+            }
+            if (row) {
+                row.classList.remove('pop-success');
+                void row.offsetWidth;
+                row.classList.add('border-emerald-400', 'pop-success');
+            }
+
+            updateFriendRowArabic(friendNum, field);
+            fitAllAnswerLines();
+            markTaskCompleted(`f${friendNum}-${field}`);
+            speakFriendRow(friendNum, field);
+        }
+
+        function getFriendRowSpeech(friendNum, field) {
+            const st = friendsState[friendNum];
+            const proLow = st.gender === 'he' ? 'he' : 'she';
+            const proCap = st.gender === 'he' ? 'He' : 'She';
+            const val = st[field];
+
+            if (field === 'likeSport') {
+                return val ? `What sports does ${proLow} like? ${proCap} likes ${val}.` : `What sports does ${proLow} like?`;
+            }
+            if (field === 'trySport') {
+                return val ? `What sports does ${proLow} want to try? ${proCap} wants to try ${val}.` : `What sports does ${proLow} want to try?`;
+            }
+            if (field === 'likeActivity') {
+                return val ? `What activities does ${proLow} like? ${proCap} likes ${val}.` : `What activities does ${proLow} like?`;
+            }
+            if (field === 'tryActivity') {
+                return val ? `What activities does ${proLow} want to try? ${proCap} wants to try ${val}.` : `What activities does ${proLow} want to try?`;
+            }
+            return '';
+        }
+
+        function speakFriendRow(friendNum, field) {
+            const text = getFriendRowSpeech(friendNum, field);
+            if (!text) return;
+            speakText(text, null, false, `f${friendNum}-row-${field}`);
+        }
+
+        async function playFriendCard(friendNum) {
+            const st = friendsState[friendNum];
+            const seq = [];
+            if (st.name) {
+                seq.push({ text: `Friend ${friendNum}: ${st.name}.`, cardId: `friend-card-${friendNum}` });
+            }
+            ['likeSport', 'trySport', 'likeActivity', 'tryActivity'].forEach(field => {
+                seq.push({ text: getFriendRowSpeech(friendNum, field), cardId: `f${friendNum}-row-${field}` });
+            });
+            await playSpeechSequence(seq);
+        }
+
+        async function playAllFriends() {
+            const seq = [];
+            [1, 2].forEach(num => {
+                const st = friendsState[num];
+                if (st.name) seq.push({ text: `Friend ${num}: ${st.name}.`, cardId: `friend-card-${num}` });
+                ['likeSport', 'trySport', 'likeActivity', 'tryActivity'].forEach(field => {
+                    seq.push({ text: getFriendRowSpeech(num, field), cardId: `f${num}-row-${field}` });
+                });
+            });
+            await playSpeechSequence(seq);
+        }
+
+        function resetAllFriends() {
+            stopAudio();
+            exitMemoryQuizMode(true);
+            [1, 2].forEach(num => {
+                friendsState[num] = { name: '', gender: 'he', likeSport: null, trySport: null, likeActivity: null, tryActivity: null };
+                const input = document.getElementById(`friend-name-${num}`);
+                if (input) input.value = '';
+                removeTaskCompleted(`f${num}-name`);
+                setFriendGender(num, 'he');
+
+                ['likeSport', 'trySport', 'likeActivity', 'tryActivity'].forEach(field => {
+                    removeTaskCompleted(`f${num}-${field}`);
+                    const btn = document.getElementById(`btn-f${num}-${field}`);
+                    const row = document.getElementById(`f${num}-row-${field}`);
+                    const isAct = field.includes('Activity');
+                    if (btn) {
+                        btn.innerHTML = `<span>${isAct ? '____________' : '________'}</span> <i class="fa-solid fa-chevron-down text-[10px]"></i>`;
+                        btn.className = isAct
+                            ? 'tactile-btn inline-flex items-center gap-1.5 min-w-[8.5rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-pink-400 bg-pink-50 hover:bg-pink-100 text-pink-800 font-black text-[0.88em] whitespace-nowrap align-middle'
+                            : 'tactile-btn inline-flex items-center gap-1.5 min-w-[7rem] justify-center px-2.5 py-0.5 mx-1 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-800 font-black text-[0.88em] whitespace-nowrap align-middle';
+                    }
+                    if (row) {
+                        row.classList.remove('border-emerald-400', 'pop-success');
+                    }
+                    updateFriendRowArabic(num, field);
+                });
+            });
+            fitAllAnswerLines();
+            showToast('تمت إعادة بطاقتي الصديقين للتدريب من جديد!');
+        }
+
+        // ==========================================
+        // وضع تحدي اختبار الذاكرة التفاعلي (Memory Quiz Mode)
+        // ==========================================
+        let quizQuestions = [];
+        let quizIndex = 0;
+        let quizScore = 0;
+        let isQuizLocked = false;
+
+        function startMemoryQuizMode() {
+            stopAudio();
+            quizQuestions = [];
+
+            [1, 2].forEach(num => {
+                const st = friendsState[num];
+                const displayName = st.name || `Friend ${num}`;
+                const arName = st.name || `الصديق ${num}`;
+                const isHe = st.gender === 'he';
+
+                const fields = [
+                    {
+                        key: 'likeSport',
+                        category: 'sport',
+                        qEn: `What sports does ${displayName} like?`,
+                        qAr: isHe ? `ما الرياضة التي يحبها ${arName}؟` : `ما الرياضة التي تحبها ${arName}؟`
+                    },
+                    {
+                        key: 'trySport',
+                        category: 'sport',
+                        qEn: `What sports does ${displayName} want to try?`,
+                        qAr: isHe ? `ما الرياضة التي يريد ${arName} أن يجربها؟` : `ما الرياضة التي تريد ${arName} أن تجربها؟`
+                    },
+                    {
+                        key: 'likeActivity',
+                        category: 'activity',
+                        qEn: `What activities does ${displayName} like?`,
+                        qAr: isHe ? `ما النشاط الذي يحبه ${arName}؟` : `ما النشاط الذي تحبه ${arName}؟`
+                    },
+                    {
+                        key: 'tryActivity',
+                        category: 'activity',
+                        qEn: `What activities does ${displayName} want to try?`,
+                        qAr: isHe ? `ما النشاط الذي يريد ${arName} أن يجربه؟` : `ما النشاط الذي تريد ${arName} أن تجربه؟`
+                    }
+                ];
+
+                fields.forEach(f => {
+                    if (st[f.key]) {
+                        quizQuestions.push({
+                            ...f,
+                            answer: st[f.key]
+                        });
+                    }
+                });
+            });
+
+            if (quizQuestions.length < 2) {
+                playGentleTryAgainTone();
+                showToast('اختر إجابتين على الأقل في بطاقتي الصديقين أولاً لتبدأ تحدي الذاكرة!');
+                return;
+            }
+
+            quizQuestions.sort(() => Math.random() - 0.5);
+            quizIndex = 0;
+            quizScore = 0;
+            isQuizLocked = false;
+
+            const panel = document.getElementById('memory-quiz-panel');
+            const cards = document.getElementById('friends-cards-container');
+            if (panel) panel.classList.remove('hidden');
+            if (cards) cards.classList.add('hidden');
+
+            renderMemoryQuizQuestion();
+            if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function renderMemoryQuizQuestion() {
+            if (quizIndex >= quizQuestions.length) {
+                launchConfetti(42);
+                playCelebrationChime(true);
+                speakText(`Awesome memory! You got ${quizScore} out of ${quizQuestions.length}!`);
+                showToast(`بطل الذاكرة! أجبت ${quizScore} من ${quizQuestions.length} إجابات صحيحة! 🏆`);
+                setTimeout(() => exitMemoryQuizMode(true), 2400);
+                return;
+            }
+
+            const q = quizQuestions[quizIndex];
+            const badge = document.getElementById('quiz-progress-badge');
+            const qEn = document.getElementById('quiz-question-en');
+            const qAr = document.getElementById('quiz-question-ar');
+            const scoreEl = document.getElementById('quiz-score-num');
+            const fbEl = document.getElementById('quiz-feedback-msg');
+            const grid = document.getElementById('quiz-options-grid');
+
+            if (badge) badge.textContent = `${quizIndex + 1} / ${quizQuestions.length}`;
+            if (qEn) qEn.textContent = q.qEn;
+            if (qAr) qAr.textContent = q.qAr;
+            if (scoreEl) scoreEl.textContent = `${quizScore}`;
+            if (fbEl) fbEl.textContent = 'اختر الإجابة الصحيحة من ذاكرتك!';
+
+            const pool = q.category === 'sport' ? sportsCatalog : activitiesCatalog;
+            const distractors = pool
+                .filter(item => item.name !== q.answer)
+                .sort(() => Math.random() - 0.5)
+                .slice(0, 3)
+                .map(item => item.name);
+            const options = [q.answer, ...distractors].sort(() => Math.random() - 0.5);
+
+            if (grid) {
+                grid.innerHTML = options.map(opt => `
+                    <button type="button" onclick="handleMemoryQuizAnswer(this, '${opt}')" class="tactile-btn bg-slate-50 hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl p-3.5 text-center shadow-sm">
+                        <span class="en-text block text-lg sm:text-xl font-black text-slate-900">${opt}</span>
+                        <span dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">${itemArMap[opt] || ''}</span>
+                    </button>
+                `).join('');
+            }
+
+            isQuizLocked = false;
+            speakText(q.qEn);
+        }
+
+        function repeatMemoryQuizQuestion() {
+            if (quizQuestions[quizIndex]) {
+                speakText(quizQuestions[quizIndex].qEn);
+            }
+        }
+
+        function handleMemoryQuizAnswer(btnEl, chosen) {
+            if (isQuizLocked) return;
+            const q = quizQuestions[quizIndex];
+            const fbEl = document.getElementById('quiz-feedback-msg');
+
+            if (chosen === q.answer) {
+                isQuizLocked = true;
+                quizScore++;
+                playCelebrationChime(false);
+                btnEl.className = 'tactile-btn bg-emerald-100 border-2 border-emerald-500 rounded-2xl p-3.5 text-center shadow-md pop-success';
+                if (fbEl) fbEl.textContent = 'إجابة صحيحة! ذاكرتك رائعة! ⭐';
+                speakText(`Great job! ${chosen}!`).then(() => {
+                    const t = setTimeout(() => {
+                        quizIndex++;
+                        renderMemoryQuizQuestion();
+                    }, 550);
+                    activeTimeouts.push(t);
+                });
+            } else {
+                playGentleTryAgainTone();
+                btnEl.classList.remove('shake');
+                void btnEl.offsetWidth;
+                btnEl.classList.add('shake', 'border-rose-400', 'bg-rose-50');
+                if (fbEl) fbEl.textContent = 'حاول التذكر مجدداً واختر إجابة أخرى!';
+                speakText('Try again!');
+            }
+        }
+
+        function exitMemoryQuizMode(silent = false) {
+            const panel = document.getElementById('memory-quiz-panel');
+            const cards = document.getElementById('friends-cards-container');
+            if (panel) panel.classList.add('hidden');
+            if (cards) cards.classList.remove('hidden');
+            fitAllAnswerLines();
+            if (!silent) {
+                stopAudio();
+                showToast('تمت العودة إلى بطاقتي الأصدقاء.');
+            }
+        }
+
+        // ==========================================
+        // قسم I Can ... (GOAL 17 & GOAL 18 — بدون قراءة صوتية)
+        // ==========================================
+        const completedGoals = new Set();
+
+        function toggleGoal(goalNum) {
+            const card = document.getElementById(`goal-card-${goalNum}`);
+            const btn = document.getElementById(`goal-btn-${goalNum}`);
+            const check = document.getElementById(`goal-check-${goalNum}`);
+
+            if (completedGoals.has(goalNum)) {
+                completedGoals.delete(goalNum);
+                removeTaskCompleted(`goal-${goalNum}`);
+                if (card) {
+                    card.classList.remove('border-emerald-400', 'bg-emerald-50/50', 'pop-success');
+                    card.classList.add('border-emerald-200');
+                }
+                if (btn) {
+                    btn.classList.remove('border-emerald-500', 'bg-emerald-100');
+                    btn.classList.add('border-indigo-400', 'bg-indigo-50');
+                }
+                if (check) {
+                    check.classList.remove('text-emerald-600');
+                    check.classList.add('text-slate-300');
+                }
+            } else {
+                completedGoals.add(goalNum);
+                markTaskCompleted(`goal-${goalNum}`);
+                if (card) {
+                    card.classList.remove('border-emerald-200');
+                    card.classList.add('border-emerald-400', 'bg-emerald-50/50', 'pop-success');
+                }
+                if (btn) {
+                    btn.classList.remove('border-indigo-400', 'bg-indigo-50');
+                    btn.classList.add('border-emerald-500', 'bg-emerald-100');
+                }
+                if (check) {
+                    check.classList.remove('text-slate-300');
+                    check.classList.add('text-emerald-600');
+                }
+                showToast(`ممتاز! تم إتقان الهدف رقم ${goalNum} (GOAL ${goalNum})! ⭐`);
+            }
+        }
+
+        // ==========================================
+        // نظام الصوت التعليمي الهادئ للمعلمة (مطابق 100% للملفات السابقة)
+        // ==========================================
+        let preferMaleTeacher = false;
+        let isSlowTrainingMode = false;
+        let isSequencePlaying = false;
+        let activeTimeouts = [];
+        let speechSessionCounter = 0;
+
+        function getCurrentSpeechRate() {
+            return isSlowTrainingMode ? 0.65 : 0.76;
+        }
+
+        function showLiveReadingToast(txt) {
+            const toast = document.getElementById('liveReadingToast');
+            const wordEl = document.getElementById('toastWord');
+            const rateEl = document.getElementById('toastRateLabel');
+            if (rateEl) rateEl.innerText = `Calm Educational Voice (${getCurrentSpeechRate()}x):`;
+            if (wordEl) wordEl.innerText = txt;
+            if (toast) {
+                toast.classList.remove('opacity-0', 'translate-y-8');
+                toast.classList.add('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function hideLiveReadingToast() {
+            const toast = document.getElementById('liveReadingToast');
+            if (toast) {
+                toast.classList.add('opacity-0', 'translate-y-8');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function toggleSpeechSpeed() {
+            isSlowTrainingMode = !isSlowTrainingMode;
+            const speedLabel = document.getElementById('speed-label');
+            if (speedLabel) {
+                speedLabel.textContent = isSlowTrainingMode ? 'بطيء جداً (0.65x)' : 'هادئ (0.76x)';
+            }
+            showToast(isSlowTrainingMode ? 'تم تفعيل النطق البطيء جداً للتدريب!' : 'تم تفعيل الصوت التعليمي الهادئ (0.76x)!');
+        }
+
+        function changeTeacherVoice(voiceMode) {
+            preferMaleTeacher = (voiceMode === 'calm-male');
+            stopAudio();
+            speakText("Hello! Ready for the Sports and Activities Memory Quiz?");
+            showToast(preferMaleTeacher ? 'تم تفعيل صوت المعلم الهادئ' : 'تم تفعيل صوت المعلمة الهادئة');
+        }
+
+        function findCalmEducationalVoice(voicesList, preferMale = false) {
+            if (!voicesList || voicesList.length === 0) return null;
+            const enVoices = voicesList.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+            const pool = enVoices.length > 0 ? enVoices : voicesList;
+
+            const femalePriority = [
+                'emma online (natural)',
+                'ava online (natural)',
+                'jenny online (natural)',
+                'aria online (natural)',
+                'michelle online (natural)',
+                'ana online (natural)',
+                'clara online (natural)',
+                'sonia online (natural)',
+                'google uk english female',
+                'google us english',
+                'samantha',
+                'karen',
+                'moira',
+                'tessa'
+            ];
+
+            const malePriority = [
+                'william multilingual',
+                'william online (natural)',
+                'andrew online (natural)',
+                'liam online (natural)',
+                'ryan online (natural)',
+                'daniel',
+                'david',
+                'mark'
+            ];
+
+            const listToCheck = preferMale ? [...malePriority, ...femalePriority] : [...femalePriority, ...malePriority];
+            for (const key of listToCheck) {
+                const match = pool.find(v => v.name.toLowerCase().includes(key));
+                if (match) return match;
+            }
+            return pool[0] || null;
+        }
+
+        function setSpeakingUI(isSpeaking) {
+            const pulse = document.getElementById('teacher-pulse');
+            const stopBtn = document.getElementById('stop-audio-btn');
+            if (isSpeaking) {
+                if (pulse) pulse.classList.remove('hidden');
+                if (stopBtn) stopBtn.classList.remove('hidden');
+            } else {
+                if (pulse) pulse.classList.add('hidden');
+                if (stopBtn) stopBtn.classList.add('hidden');
+            }
+        }
+
+        function clearHighlights() {
+            document.querySelectorAll('.active-reading-box').forEach(el => {
+                el.classList.remove('active-reading-box');
+            });
+            document.querySelectorAll('.active-reading-text').forEach(el => {
+                el.classList.remove('active-reading-text');
+            });
+        }
+
+        function highlightCardById(cardId) {
+            clearHighlights();
+            if (!cardId) return;
+            const el = document.getElementById(cardId);
+            if (!el) return;
+            el.classList.add('active-reading-box');
+            const innerText = el.querySelector('.sentence-text');
+            if (innerText) innerText.classList.add('active-reading-text');
+            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function stopAudio() {
+            isSequencePlaying = false;
+            speechSessionCounter++;
+            activeTimeouts.forEach(t => {
+                clearTimeout(t);
+                clearInterval(t);
+            });
+            activeTimeouts = [];
+
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+            clearHighlights();
+            hideLiveReadingToast();
+            setSpeakingUI(false);
+        }
+
+        function speakText(text, btnElement = null, keepSequenceState = false, highlightCardId = null) {
+            return new Promise((resolve) => {
+                try {
+                    if (!keepSequenceState) {
+                        stopAudio();
+                    }
+
+                    const mySession = speechSessionCounter;
+                    const rate = getCurrentSpeechRate();
+                    const pitch = preferMaleTeacher ? 0.94 : 1.04;
+
+                    if (highlightCardId) {
+                        highlightCardById(highlightCardId);
+                    } else {
+                        clearHighlights();
+                    }
+                    showLiveReadingToast(text);
+                    setSpeakingUI(true);
+
+                    let finished = false;
+                    let safetyTimer = null;
+                    const finishOnce = () => {
+                        if (finished) return;
+                        finished = true;
+                        if (safetyTimer) clearTimeout(safetyTimer);
+                        if (!keepSequenceState && mySession === speechSessionCounter) {
+                            clearHighlights();
+                            hideLiveReadingToast();
+                            setSpeakingUI(false);
+                        }
+                        resolve();
+                    };
+
+                    const words = text.trim().split(/\s+/).filter(Boolean).length;
+                    const safetyMs = Math.max(2200, Math.round((words / rate) * 760) + 1900);
+                    safetyTimer = setTimeout(finishOnce, safetyMs);
+                    activeTimeouts.push(safetyTimer);
+
+                    if (!('speechSynthesis' in window)) {
+                        return;
+                    }
+
+                    const startTimer = setTimeout(() => {
+                        if (mySession !== speechSessionCounter || finished) return;
+                        try {
+                            const voices = window.speechSynthesis.getVoices();
+                            const chosenVoice = findCalmEducationalVoice(voices, preferMaleTeacher);
+
+                            const utterance = new SpeechSynthesisUtterance(text);
+                            window.activeUtteranceRef = utterance;
+                            if (chosenVoice) {
+                                utterance.voice = chosenVoice;
+                                utterance.lang = chosenVoice.lang || 'en-US';
+                            } else {
+                                utterance.lang = 'en-US';
+                            }
+                            utterance.rate = rate;
+                            utterance.pitch = pitch;
+                            utterance.volume = 1.0;
+
+                            utterance.onend = finishOnce;
+                            utterance.onerror = (err) => {
+                                if (err && (err.error === 'canceled' || err.error === 'interrupted')) return;
+                                finishOnce();
+                            };
+
+                            window.speechSynthesis.speak(utterance);
+                        } catch (e) {
+                            finishOnce();
+                        }
+                    }, 50);
+                    activeTimeouts.push(startTimer);
+                } catch (err) {
+                    resolve();
+                }
+            });
+        }
+
+        async function playSpeechSequence(list) {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let i = 0; i < list.length; i++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    const item = list[i];
+                    await speakText(item.text, null, true, item.cardId);
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (i < list.length - 1) {
+                        await new Promise(res => {
+                            const t = setTimeout(res, 450);
+                            activeTimeouts.push(t);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        let toastTimer = null;
+        function showToast(message) {
+            const toast = document.getElementById('toast-message');
+            const toastText = document.getElementById('toast-text');
+            if (!toast || !toastText) return;
+
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        window.addEventListener('resize', fitAllAnswerLines);
+        window.onload = function () {
+            setFriendGender(1, 'he');
+            setFriendGender(2, 'he');
+            fitAllAnswerLines();
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(() => {
+                    fitAllAnswerLines();
+                });
+            }
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.getVoices();
+                    window.speechSynthesis.onvoiceschanged = () => {
+                        window.speechSynthesis.getVoices();
+                    };
+                } catch (e) {}
+            }
+        };
+    </script>
+</body>
+</html>
